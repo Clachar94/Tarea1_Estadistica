@@ -1,0 +1,107 @@
+---
+title: "Percepción y uso de la Inteligencia Artificial en la vida cotidiana"
+author: "Claret Rodríguez Jiménez"
+date: "2025-10-01"
+output:
+  html_document:
+    theme: spacelab
+    toc: true
+    toc_float: true
+    highlight: tango
+    css: "styles.css"
+---
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+
+
+
+
+# 1.1 Título del Cuestionario
+
+::: {.caja-seccion}
+**Percepción y uso de la Inteligencia Artificial en la vida cotidiana**
+:::
+
+# 1.2 Introducción
+
+::: {.caja-seccion}
+**Propósito del cuestionario**
+
+Este cuestionario busca conocer qué piensan las personas sobre la Inteligencia Artificial (IA) y cómo la usan en su día a día. El interés es identificar cuáles beneficios encuentran, qué inquietudes tienen y qué tan familiarizados están con esta tecnología.
+
+**Importancia del estudio**
+
+Hoy en día la IA está presente en muchos espacios de la vida diaria, como aplicaciones, redes sociales y servicios en línea. Saber cómo la perciben los usuarios ayuda a comprender su nivel de aceptación y confianza, y además puede servir de apoyo para investigaciones, proyectos educativos o futuras decisiones relacionadas con el tema.
+
+
+**Instrucciones para los participantes**
+
+- Responda todas las preguntas con sinceridad.
+
+- No hay respuestas correctas ni incorrectas.
+
+- El cuestionario es corto y dura entre 5 y 10 minutos.
+
+
+**Confidencialidad y uso de los datos**
+
+La información que usted brinde será utilizada únicamente con fines académicos. Los resultados se presentarán de manera general y nunca de forma individual.
+:::
+
+
+
+# 1.3 Población meta
+
+::: {.caja-seccion}
+**Características de las personas participantes**
+
+El cuestionario está dirigido a personas mayores de 18 años, de distintos géneros, niveles de estudio y ocupaciones, residentes en Costa Rica.
+
+
+**Criterios de inclusión**
+
+
+- Ser mayor de 18 años.
+
+
+- Residir en Costa Rica.
+
+
+- Aceptar participar de forma voluntaria.
+
+
+
+**Criterios de exclusión**
+
+- Menores de edad.
+
+- Personas que no deseen responder o dejen el cuestionario incompleto.
+
+
+**Tamaño estimado de la muestra**
+Se espera aplicar el cuestionario a unas 30 a 50 personas como muestra representativa.
+.
+:::
+
+# 1.4 Objetivo general
+
+::: {.caja-seccion}
+Conocer cómo perciben y utilizan la Inteligencia Artificial las personas adultas en Costa Rica, con el fin de identificar su nivel de aceptación, la utilidad que le ven y las principales preocupaciones que les genera.
+
+
+
+
+:::
+
+# 1.5 Enlace del cuestionario
+
+::: {.caja-seccion}
+https://forms.office.com/r/Swj1NL9dBD
+
+:::
